@@ -62,6 +62,29 @@ export interface BlogPostEntry {
 // To publish a post, add it here (see BLOG_TEMPLATE.md).
 export const BLOG_POSTS: BlogPostEntry[] = [
   {
+    id: "dont-look-for-the-best-coworking-in-medellin",
+    slugs: {
+      en: "dont-look-for-the-best-coworking-in-medellin",
+      es: "no-busques-el-mejor-coworking-de-medellin",
+    },
+    publishDate: "2026-11-02",
+    lastModified: "2026-11-02",
+    title: {
+      en: "Don't Look for the Best Coworking in Medellín",
+      es: "No busques el mejor coworking de Medellín"
+    },
+    excerpt: {
+      en: "“Best coworking” rankings measure Wi-Fi and price, not the noise, energy and people your session needs today. How to choose a coworking in Medellín with real context.",
+      es: "Los rankings de “mejor coworking” miden Wi-Fi y precio, no el ruido, la energía y la gente que tu sesión necesita hoy. Cómo elegir coworking en Medellín con contexto real."
+    },
+    readingTime: "5 min",
+    category: {
+      en: "City Guide",
+      es: "Guía de Ciudad"
+    },
+    featured: false
+  },
+  {
     id: "the-right-place-today-isnt-the-usual-one",
     slugs: {
       en: "the-right-place-today-isnt-the-usual-one",
