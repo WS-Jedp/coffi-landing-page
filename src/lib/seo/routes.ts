@@ -62,6 +62,29 @@ export interface BlogPostEntry {
 // To publish a post, add it here (see BLOG_TEMPLATE.md).
 export const BLOG_POSTS: BlogPostEntry[] = [
   {
+    id: "your-productivity-depends-on-your-environment",
+    slugs: {
+      en: "your-productivity-depends-on-your-environment",
+      es: "tu-productividad-depende-del-ambiente",
+    },
+    publishDate: "2026-11-04",
+    lastModified: "2026-11-04",
+    title: {
+      en: "Your Productivity Doesn't Depend on Your Discipline",
+      es: "Tu productividad no depende de tu disciplina"
+    },
+    excerpt: {
+      en: "Your output depends less on discipline than on the environment you're in. What 2026 research on superteams, noise and light says — and why the usual café isn't always right.",
+      es: "Tu rendimiento depende menos de la disciplina que del ambiente en el que estás. Lo que dice la investigación de 2026 sobre superteams, ruido y luz — y por qué el café de siempre no siempre sirve."
+    },
+    readingTime: "5 min",
+    category: {
+      en: "Workspace Guide",
+      es: "Guía de Espacios"
+    },
+    featured: false
+  },
+  {
     id: "dont-look-for-the-best-coworking-in-medellin",
     slugs: {
       en: "dont-look-for-the-best-coworking-in-medellin",
