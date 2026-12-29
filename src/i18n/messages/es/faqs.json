@@ -75,11 +75,11 @@
     },
     "deleteAccount": {
       "question": "¿Cómo puedo eliminar mi cuenta?",
-      "answer": "Si quieres eliminar tu cuenta, puedes hacerlo desde la configuración de tu perfil o escribirnos a letscoffi@gmail.com y te ayudamos."
+      "answer": "Si quieres eliminar tu cuenta, puedes hacerlo desde la configuración de tu perfil o escribirnos a soporte@coffi.com.co y te ayudamos."
     },
     "technicalIssues": {
       "question": "¿A quién contacto si tengo problemas técnicos?",
-      "answer": "Si tienes cualquier problema técnico, escríbele a nuestro equipo de soporte a letscoffi@gmail.com."
+      "answer": "Si tienes cualquier problema técnico, escríbele a nuestro equipo de soporte a soporte@coffi.com.co."
     }
   }
 }

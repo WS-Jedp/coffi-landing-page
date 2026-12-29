@@ -75,11 +75,11 @@
     },
     "deleteAccount": {
       "question": "How can I delete my account?",
-      "answer": "If you wish to delete your account, you can do so by going to your profile settings or contacting us at help@coffi.com for assistance."
+      "answer": "If you wish to delete your account, you can do so by going to your profile settings or contacting us at soporte@coffi.com.co for assistance."
     },
     "technicalIssues": {
       "question": "Who do I contact for technical issues?",
-      "answer": "For any technical issues, feel free to reach out to our support team at help@coffi.com."
+      "answer": "For any technical issues, feel free to reach out to our support team at soporte@coffi.com.co."
     }
   }
 }

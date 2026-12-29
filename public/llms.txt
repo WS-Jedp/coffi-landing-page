@@ -38,7 +38,7 @@ Coffi is not a social network and has no feed or people directory. You pick what
 ## Contact and support
 
 - [FAQs](https://coffi.com.co/faqs): Answers about plans, privacy, accounts and using Coffi ([Spanish](https://coffi.com.co/es/faqs)).
-- [Contact](https://coffi.com.co/contact-us): Write to the Coffi team at letscoffi@gmail.com ([Spanish](https://coffi.com.co/es/contact-us)).
+- [Contact](https://coffi.com.co/contact-us): Write to the Coffi team at hola@coffi.com.co ([Spanish](https://coffi.com.co/es/contact-us)).
 
 ## Optional
 

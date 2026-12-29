@@ -241,7 +241,7 @@ export default function TermsOfService() {
         </h2>
         <p>
           For questions or concerns about these Terms, please contact us at
-          help@coffi.com.
+          soporte@coffi.com.co.
         </p>
       </section>
 

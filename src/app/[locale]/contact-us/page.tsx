@@ -18,10 +18,10 @@ export default function ContactUs() {
         <div className="text-md font-normal text-start space-y-4">
           <p>
             <a
-              href="mailto:letscoffi@gmail.com"
+              href="mailto:hola@coffi.com.co"
               className="font-bold text-coffi-purple underline hover:text-coffi-purple/70 transition text-4xl md:text-6xl"
             >
-              letscoffi@gmail.com
+              hola@coffi.com.co
             </a>
           </p>
           <p>{t("contact.howItWorks.description")}</p>

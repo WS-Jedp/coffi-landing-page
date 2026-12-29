@@ -4,7 +4,7 @@
 
 Website: https://coffi.com.co (Spanish: https://coffi.com.co/es)
 App: https://app.coffi.com.co
-Support: letscoffi@gmail.com
+Support: soporte@coffi.com.co
 Short index of this site: https://coffi.com.co/llms.txt
 
 ## What Coffi is
@@ -89,7 +89,7 @@ Full FAQs: https://coffi.com.co/faqs (Spanish: https://coffi.com.co/es/faqs)
 
 ## Contact and support
 
-Email: letscoffi@gmail.com
+Email: hola@coffi.com.co
 Contact page: https://coffi.com.co/contact-us (Spanish: https://coffi.com.co/es/contact-us)
 
 ## Pages

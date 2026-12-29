@@ -202,7 +202,7 @@ export default function PrivacyPolicy() {
         </h2>
         <p>
           If you have any questions or concerns about this Privacy Policy or our
-          privacy practices, please contact us at help@coffi.com
+          privacy practices, please contact us at soporte@coffi.com.co
         </p>
       </section>
 
